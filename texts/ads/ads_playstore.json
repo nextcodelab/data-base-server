@@ -58,16 +58,6 @@
     "duration": 10,
     "tag": "",
     "exclude_app_ids": ""
-  },
-  {
-    "id": "com.nextcodelab.cash_references",
-    "title": "References Tracker",
-    "description": "Organize and track your references in one place.",
-    "link": "https://play.google.com/store/apps/details?id=com.nextcodelab.cash_references",
-    "icon": "https://play-lh.googleusercontent.com/fJ0oMAGvfwhcuHhRjpm7A2zsGOYb3AwjBmBN8qexx9i5Fm6CR6slZ3FHrK0N3YEz2VOMTehcefdPpP9GbB-dCw=s0-br30",
-    "duration": 10,
-    "tag": "",
-    "exclude_app_ids": ""
   }
 ]
 
