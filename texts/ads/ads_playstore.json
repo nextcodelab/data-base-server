@@ -1,1 +1,73 @@
+[
+  {
+    "id": "com.nxtccode.biblenotebook",
+    "title": "Shepherd Bible",
+    "description": "Read and study the Bible offline, listen to audio, and save highlights, bookmarks, and notes.",
+    "link": "https://play.google.com/store/apps/details?id=com.nxtccode.biblenotebook",
+    "icon": "https://play-lh.googleusercontent.com/sTMo4GwCrRptwY8Pze7oBFGt1UASl6me-3TPT5JDc9Qu39vk7f7jpCMXDvg-r6w-Vl9CxvHq_we3KBoEHCDiOQ=s0-br30",
+    "duration": 10,
+    "tag": "",
+    "exclude_app_ids": ""
+  },
+  {
+    "id": "com.nextcodelab.chessgrandmaster",
+    "title": "Chess⁺",
+    "description": "Play chess online or locally, or practice against the computer.",
+    "link": "https://play.google.com/store/apps/details?id=com.nextcodelab.chessgrandmaster",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYhXpTOeJ18xX7t54dNwU9NEG-J22PAsNPwDUqJPZawRaooWVnxHwU_TPytcV2pEo1TsCLz21dpuEVgPayvflPzsvaeJ0ae=s0-br30",
+    "duration": 10,
+    "tag": "",
+    "exclude_app_ids": ""
+  },
+  {
+    "id": "com.robel.qrscan",
+    "title": "QR & Barcode",
+    "description": "Scan QR codes and barcodes with your phone.",
+    "link": "https://play.google.com/store/apps/details?id=com.robel.qrscan",
+    "icon": "https://play-lh.googleusercontent.com/wDB2dv6nCS9aYKjRxz7-VnMPuLDSvaRfGFPbZZyinAm4qrrSUkDAw9kqvjZLjo1bAQJRgeRSQp6gd5c69w0MEA=s0-br30",
+    "duration": 10,
+    "tag": "",
+    "exclude_app_ids": ""
+  },
+  {
+    "id": "com.cloudlabstudio.englishdictionary",
+    "title": "English Dictionary Offline",
+    "description": "Look up English words and definitions offline.",
+    "link": "https://play.google.com/store/apps/details?id=com.cloudlabstudio.englishdictionary",
+    "icon": "https://play-lh.googleusercontent.com/RVudXjLk1jrG98nx_rbHNDdGnGRDQnSjvWJKfGiz-GIilIeOyp6qxznluhM_16NwoSw5k9QMyrDfbvTAp5Dz=s0-br30",
+    "duration": 10,
+    "tag": "",
+    "exclude_app_ids": ""
+  },
+  {
+    "id": "com.cloudlabstudio.grocerypricetracker",
+    "title": "Quick Store",
+    "description": "Track grocery prices and organize your shopping.",
+    "link": "https://play.google.com/store/apps/details?id=com.cloudlabstudio.grocerypricetracker",
+    "icon": "https://play-lh.googleusercontent.com/v3d_7BOBpDKXKsP0hQi5itOpKnJcR4B8GtVNpIKHQzbQ_L4f3XdE6GOi5q3IBVqSo3uSCxjtCowvsYRIt472Gg=s0-br30",
+    "duration": 10,
+    "tag": "",
+    "exclude_app_ids": ""
+  },
+  {
+    "id": "com.nextcodelab.text_to_speech",
+    "title": "Text to Speech - AI Voices",
+    "description": "Turn text into speech with AI voices in multiple languages.",
+    "link": "https://play.google.com/store/apps/details?id=com.nextcodelab.text_to_speech",
+    "icon": "https://play-lh.googleusercontent.com/yRx9SsJtx1z0tUkMqu0AoW4qia5C_In3cy3evZkrIxx28kKD7idimHUn8lgRncp3LZ_biVkR8cC6ZCr4fvOnIg=s0-br30",
+    "duration": 10,
+    "tag": "",
+    "exclude_app_ids": ""
+  },
+  {
+    "id": "com.nextcodelab.cash_references",
+    "title": "References Tracker",
+    "description": "Organize and track your references in one place.",
+    "link": "https://play.google.com/store/apps/details?id=com.nextcodelab.cash_references",
+    "icon": "https://play-lh.googleusercontent.com/fJ0oMAGvfwhcuHhRjpm7A2zsGOYb3AwjBmBN8qexx9i5Fm6CR6slZ3FHrK0N3YEz2VOMTehcefdPpP9GbB-dCw=s0-br30",
+    "duration": 10,
+    "tag": "",
+    "exclude_app_ids": ""
+  }
+]
 
