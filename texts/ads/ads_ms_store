@@ -1,0 +1,52 @@
+[
+  {
+    "id": "472fe1b3-abb8-4129-964c-d382c3a64feb",
+    "title": "Text to Speech - AI Voices",
+    "description": "With Text to Speech, turn your text into speech using natural AI voices in multiple languages. Listen in the app or save the audio to enjoy later.",
+    "link": "https://www.microsoft.com/en-us/p/text-to-speech/9pmv6wxsdhjp",
+    "icon": "https://store-images.s-microsoft.com/image/apps.7252.14286294889488246.cfdf0a63-9a09-456a-badc-31cbc37722ad.40abb2e9-a277-4423-9170-3ec387244fe9?mode=scale",
+    "duration": 10,
+    "tag": "",
+    "exclude_app_ids": ""
+  },
+  {
+    "id": "d09904d3-33b7-4f18-add1-b8f2e9f6280e",
+    "title": "Battery overcharging can be harmful to battery.",
+    "description": "To protect your battery from overcharging, you should unplug your device after the battery is done charging.",
+    "link": "https://www.microsoft.com/store/productId/9N1V03MZCZ86",
+    "icon": "https://store-images.s-microsoft.com/image/apps.21193.13964761162974245.f14d1794-d90b-4fa9-9c2d-46aefa937d85.5c38f237-f433-463a-92cc-1e22587dc82c?mode=scale",
+    "duration": 10,
+    "tag": "",
+    "exclude_app_ids": ""
+  },
+  {
+    "id": "8bb1871b-057f-4864-8067-001ce130b0a0",
+    "title": "English Dictionary - Offline",
+    "description": "Learn English dictionary with Word of the day ",
+    "link": "https://www.microsoft.com/en-us/p/english-dictionary-offline/9nsmlkmc3wb6",
+    "icon": "https://store-images.s-microsoft.com/image/apps.32184.14360665815359089.a883210a-6ba0-481b-b265-501e27f77adf.3979cef8-67de-4d91-adec-ac06290a5b46?mode=scale",
+    "duration": 10,
+    "tag": "",
+    "exclude_app_ids": ""
+  },
+  {
+    "id": "b888a6f2-cd12-4f43-8e65-413be613db9f",
+    "title": "Bible - Multi Version",
+    "description": "Seek the Kingdom of God above all else, and live righteously, and he will give you everything you need. Read the words of God daily. Life is temporary but God promise is eternal",
+    "link": "https://www.microsoft.com/en-us/p/bible-multi-version/9pprws532n91",
+    "icon": "https://store-images.s-microsoft.com/image/apps.60775.14323172057173048.df0b010d-68c6-4f2f-bb15-3f55db6f787e.355987f9-3954-477a-bc6b-d9c373dca459?mode=scale",
+    "duration": 30,
+    "tag": "",
+    "exclude_app_ids": ""
+  },
+  {
+    "id": "xdsvdfvdvsdvsdvv",
+    "title": "Find a match, challenge a friend, or play the computer.",
+    "description": "Challenge a friend with a room code, play together over local Wi-Fi, find an online player, or choose a CPU level and play at your own pace. Chess Nexo has a match for every mood.",
+    "link": "https://apps.microsoft.com/detail/9nqfbv0xstrp",
+    "icon": "https://store-images.s-microsoft.com/image/apps.22750.13770578176192332.8856a82b-c447-45ba-b78f-4927d8d58f13.809ad319-bf28-40c1-862b-6e38da2aaec2?h=170",
+    "duration": 10,
+    "tag": "",
+    "exclude_app_ids": ""
+  }
+]
