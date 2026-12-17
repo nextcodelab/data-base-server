@@ -1,4 +1,3 @@
-
 {
   "coin_packs": [
     {
@@ -78,6 +77,1644 @@
       "is_language_pack": true,
       "data": [
         "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/es/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-af",
+      "name": "Afrikaans Word Pack",
+      "description": "Unlock 313 Afrikaans words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "af",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/af/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ak",
+      "name": "Akan Word Pack",
+      "description": "Unlock 257 Akan words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ak",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ak/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-sq",
+      "name": "Albanian Word Pack",
+      "description": "Unlock 239 Albanian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "sq",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/sq/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-am",
+      "name": "Amharic Word Pack",
+      "description": "Unlock 107 Amharic words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "am",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/am/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-blo",
+      "name": "Anii Word Pack",
+      "description": "Unlock 46 Anii words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "blo",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/blo/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ar",
+      "name": "Arabic Word Pack",
+      "description": "Unlock 172 Arabic words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ar",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ar/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-hy",
+      "name": "Armenian Word Pack",
+      "description": "Unlock 272 Armenian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "hy",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/hy/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-as",
+      "name": "Assamese Word Pack",
+      "description": "Unlock 76 Assamese words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "as",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/as/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-az",
+      "name": "Azerbaijani Word Pack",
+      "description": "Unlock 244 Azerbaijani words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "az",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/az/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-bn",
+      "name": "Bangla Word Pack",
+      "description": "Unlock 83 Bangla words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "bn",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/bn/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ba",
+      "name": "Bashkir Word Pack",
+      "description": "Unlock 249 Bashkir words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ba",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ba/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-eu",
+      "name": "Basque Word Pack",
+      "description": "Unlock 279 Basque words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "eu",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/eu/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-be",
+      "name": "Belarusian Word Pack",
+      "description": "Unlock 279 Belarusian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "be",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/be/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-bs",
+      "name": "Bosnian Word Pack",
+      "description": "Unlock 279 Bosnian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "bs",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/bs/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-br",
+      "name": "Breton Word Pack",
+      "description": "Unlock 234 Breton words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "br",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/br/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-bg",
+      "name": "Bulgarian Word Pack",
+      "description": "Unlock 272 Bulgarian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "bg",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/bg/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-yue-hans",
+      "name": "Cantonese (Simplified) Word Pack",
+      "description": "Unlock 377 Cantonese (Simplified) words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "yue-Hans",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/yue-hans/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-yue",
+      "name": "Cantonese Word Pack",
+      "description": "Unlock 377 Cantonese words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "yue",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/yue/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ca",
+      "name": "Catalan Word Pack",
+      "description": "Unlock 260 Catalan words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ca",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ca/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-chr",
+      "name": "Cherokee Word Pack",
+      "description": "Unlock 106 Cherokee words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "chr",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/chr/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-zh",
+      "name": "Chinese Word Pack",
+      "description": "Unlock 390 Chinese words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "zh",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/zh/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-cv",
+      "name": "Chuvash Word Pack",
+      "description": "Unlock 252 Chuvash words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "cv",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/cv/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-hr",
+      "name": "Croatian Word Pack",
+      "description": "Unlock 276 Croatian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "hr",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/hr/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-cs",
+      "name": "Czech Word Pack",
+      "description": "Unlock 268 Czech words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "cs",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/cs/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-da",
+      "name": "Danish Word Pack",
+      "description": "Unlock 325 Danish words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "da",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/da/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-nl",
+      "name": "Dutch Word Pack",
+      "description": "Unlock 315 Dutch words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "nl",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/nl/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-et",
+      "name": "Estonian Word Pack",
+      "description": "Unlock 335 Estonian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "et",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/et/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-fo",
+      "name": "Faroese Word Pack",
+      "description": "Unlock 317 Faroese words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "fo",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/fo/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-fil",
+      "name": "Filipino Word Pack",
+      "description": "Unlock 269 Filipino words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "fil",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/fil/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-fi",
+      "name": "Finnish Word Pack",
+      "description": "Unlock 331 Finnish words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "fi",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/fi/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-fr",
+      "name": "French Word Pack",
+      "description": "Unlock 268 French words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "fr",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/fr/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-gl",
+      "name": "Galician Word Pack",
+      "description": "Unlock 282 Galician words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "gl",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/gl/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ka",
+      "name": "Georgian Word Pack",
+      "description": "Unlock 271 Georgian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ka",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ka/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-de",
+      "name": "German Word Pack",
+      "description": "Unlock 339 German words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "de",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/de/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-el",
+      "name": "Greek Word Pack",
+      "description": "Unlock 287 Greek words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "el",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/el/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-gu",
+      "name": "Gujarati Word Pack",
+      "description": "Unlock 84 Gujarati words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "gu",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/gu/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ha",
+      "name": "Hausa Word Pack",
+      "description": "Unlock 179 Hausa words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ha",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ha/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-he",
+      "name": "Hebrew Word Pack",
+      "description": "Unlock 206 Hebrew words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "he",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/he/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-hi",
+      "name": "Hindi Word Pack",
+      "description": "Unlock 70 Hindi words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "hi",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/hi/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-hu",
+      "name": "Hungarian Word Pack",
+      "description": "Unlock 308 Hungarian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "hu",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/hu/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-is",
+      "name": "Icelandic Word Pack",
+      "description": "Unlock 334 Icelandic words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "is",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/is/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ig",
+      "name": "Igbo Word Pack",
+      "description": "Unlock 154 Igbo words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ig",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ig/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-id",
+      "name": "Indonesian Word Pack",
+      "description": "Unlock 211 Indonesian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "id",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/id/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ga",
+      "name": "Irish Word Pack",
+      "description": "Unlock 235 Irish words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ga",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ga/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-it",
+      "name": "Italian Word Pack",
+      "description": "Unlock 293 Italian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "it",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/it/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ja",
+      "name": "Japanese Word Pack",
+      "description": "Unlock 401 Japanese words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ja",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ja/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-jv",
+      "name": "Javanese Word Pack",
+      "description": "Unlock 210 Javanese words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "jv",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/jv/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-kl",
+      "name": "Kalaallisut Word Pack",
+      "description": "Unlock 227 Kalaallisut words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "kl",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/kl/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-kn",
+      "name": "Kannada Word Pack",
+      "description": "Unlock 95 Kannada words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "kn",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/kn/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-kk-arab",
+      "name": "Kazakh (Arabic script) Word Pack",
+      "description": "Unlock 253 Kazakh (Arabic script) words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "kk-Arab",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/kk-arab/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-kk",
+      "name": "Kazakh Word Pack",
+      "description": "Unlock 251 Kazakh words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "kk",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/kk/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-km",
+      "name": "Khmer Word Pack",
+      "description": "Unlock 283 Khmer words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "km",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/km/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-rw",
+      "name": "Kinyarwanda Word Pack",
+      "description": "Unlock 174 Kinyarwanda words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "rw",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/rw/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-kok",
+      "name": "Konkani Word Pack",
+      "description": "Unlock 81 Konkani words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "kok",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/kok/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ko",
+      "name": "Korean Word Pack",
+      "description": "Unlock 312 Korean words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ko",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ko/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ky",
+      "name": "Kyrgyz Word Pack",
+      "description": "Unlock 226 Kyrgyz words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ky",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ky/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-quc",
+      "name": "Kʼicheʼ Word Pack",
+      "description": "Unlock 58 Kʼicheʼ words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "quc",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/quc/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-lo",
+      "name": "Lao Word Pack",
+      "description": "Unlock 311 Lao words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "lo",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/lo/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-lv",
+      "name": "Latvian Word Pack",
+      "description": "Unlock 274 Latvian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "lv",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/lv/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-lt",
+      "name": "Lithuanian Word Pack",
+      "description": "Unlock 271 Lithuanian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "lt",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/lt/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-dsb",
+      "name": "Lower Sorbian Word Pack",
+      "description": "Unlock 249 Lower Sorbian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "dsb",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/dsb/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-lb",
+      "name": "Luxembourgish Word Pack",
+      "description": "Unlock 230 Luxembourgish words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "lb",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/lb/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-mk",
+      "name": "Macedonian Word Pack",
+      "description": "Unlock 269 Macedonian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "mk",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/mk/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ms",
+      "name": "Malay Word Pack",
+      "description": "Unlock 180 Malay words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ms",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ms/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ml",
+      "name": "Malayalam Word Pack",
+      "description": "Unlock 85 Malayalam words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ml",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ml/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-mt",
+      "name": "Maltese Word Pack",
+      "description": "Unlock 197 Maltese words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "mt",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/mt/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-mr",
+      "name": "Marathi Word Pack",
+      "description": "Unlock 77 Marathi words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "mr",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/mr/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-mn",
+      "name": "Mongolian Word Pack",
+      "description": "Unlock 190 Mongolian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "mn",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/mn/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-mi",
+      "name": "Māori Word Pack",
+      "description": "Unlock 163 Māori words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "mi",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/mi/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ne",
+      "name": "Nepali Word Pack",
+      "description": "Unlock 72 Nepali words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ne",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ne/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-pcm",
+      "name": "Nigerian Pidgin Word Pack",
+      "description": "Unlock 204 Nigerian Pidgin words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "pcm",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/pcm/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-nso",
+      "name": "Northern Sotho Word Pack",
+      "description": "Unlock 173 Northern Sotho words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "nso",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/nso/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-no",
+      "name": "Norwegian Word Pack",
+      "description": "Unlock 339 Norwegian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "no",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/no/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-or",
+      "name": "Odia Word Pack",
+      "description": "Unlock 45 Odia words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "or",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/or/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-om",
+      "name": "Oromo Word Pack",
+      "description": "Unlock 216 Oromo words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "om",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/om/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ps",
+      "name": "Pashto Word Pack",
+      "description": "Unlock 190 Pashto words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ps",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ps/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-fa",
+      "name": "Persian Word Pack",
+      "description": "Unlock 177 Persian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "fa",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/fa/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-pl",
+      "name": "Polish Word Pack",
+      "description": "Unlock 275 Polish words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "pl",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/pl/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-pt",
+      "name": "Portuguese Word Pack",
+      "description": "Unlock 275 Portuguese words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "pt",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/pt/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-pa-arab",
+      "name": "Punjabi (Arabic script) Word Pack",
+      "description": "Unlock 114 Punjabi (Arabic script) words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "pa-Arab",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/pa-arab/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-pa",
+      "name": "Punjabi Word Pack",
+      "description": "Unlock 87 Punjabi words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "pa",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/pa/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-qu",
+      "name": "Quechua Word Pack",
+      "description": "Unlock 262 Quechua words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "qu",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/qu/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-rhg",
+      "name": "Rohingya Word Pack",
+      "description": "Unlock 81 Rohingya words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "rhg",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/rhg/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ro",
+      "name": "Romanian Word Pack",
+      "description": "Unlock 254 Romanian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ro",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ro/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-rm",
+      "name": "Romansh Word Pack",
+      "description": "Unlock 260 Romansh words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "rm",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/rm/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ru",
+      "name": "Russian Word Pack",
+      "description": "Unlock 291 Russian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ru",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ru/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-sc",
+      "name": "Sardinian Word Pack",
+      "description": "Unlock 269 Sardinian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "sc",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/sc/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-gd",
+      "name": "Scottish Gaelic Word Pack",
+      "description": "Unlock 205 Scottish Gaelic words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "gd",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/gd/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-sr-latn",
+      "name": "Serbian (Latin script) Word Pack",
+      "description": "Unlock 273 Serbian (Latin script) words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "sr-Latn",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/sr-latn/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-sr",
+      "name": "Serbian Word Pack",
+      "description": "Unlock 273 Serbian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "sr",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/sr/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-sd",
+      "name": "Sindhi Word Pack",
+      "description": "Unlock 176 Sindhi words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "sd",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/sd/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-si",
+      "name": "Sinhala Word Pack",
+      "description": "Unlock 111 Sinhala words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "si",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/si/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-sk",
+      "name": "Slovak Word Pack",
+      "description": "Unlock 290 Slovak words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "sk",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/sk/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-sl",
+      "name": "Slovenian Word Pack",
+      "description": "Unlock 261 Slovenian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "sl",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/sl/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-so",
+      "name": "Somali Word Pack",
+      "description": "Unlock 181 Somali words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "so",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/so/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-sw",
+      "name": "Swahili Word Pack",
+      "description": "Unlock 231 Swahili words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "sw",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/sw/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-sv",
+      "name": "Swedish Word Pack",
+      "description": "Unlock 329 Swedish words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "sv",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/sv/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-tg",
+      "name": "Tajik Word Pack",
+      "description": "Unlock 171 Tajik words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "tg",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/tg/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ta",
+      "name": "Tamil Word Pack",
+      "description": "Unlock 157 Tamil words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ta",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ta/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-te",
+      "name": "Telugu Word Pack",
+      "description": "Unlock 69 Telugu words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "te",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/te/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-th",
+      "name": "Thai Word Pack",
+      "description": "Unlock 347 Thai words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "th",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/th/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ti",
+      "name": "Tigrinya Word Pack",
+      "description": "Unlock 123 Tigrinya words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ti",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ti/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-to",
+      "name": "Tongan Word Pack",
+      "description": "Unlock 220 Tongan words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "to",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/to/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-zh-hant",
+      "name": "Traditional Chinese Word Pack",
+      "description": "Unlock 401 Traditional Chinese words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "zh-Hant",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/zh-hant/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-tn",
+      "name": "Tswana Word Pack",
+      "description": "Unlock 171 Tswana words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "tn",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/tn/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-tr",
+      "name": "Turkish Word Pack",
+      "description": "Unlock 230 Turkish words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "tr",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/tr/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-tk",
+      "name": "Turkmen Word Pack",
+      "description": "Unlock 248 Turkmen words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "tk",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/tk/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-uk",
+      "name": "Ukrainian Word Pack",
+      "description": "Unlock 263 Ukrainian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "uk",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/uk/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-hsb",
+      "name": "Upper Sorbian Word Pack",
+      "description": "Unlock 247 Upper Sorbian words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "hsb",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/hsb/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ur",
+      "name": "Urdu Word Pack",
+      "description": "Unlock 176 Urdu words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ur",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ur/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-ug",
+      "name": "Uyghur Word Pack",
+      "description": "Unlock 171 Uyghur words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "ug",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/ug/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-uz",
+      "name": "Uzbek Word Pack",
+      "description": "Unlock 232 Uzbek words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "uz",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/uz/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-cy",
+      "name": "Welsh Word Pack",
+      "description": "Unlock 222 Welsh words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "cy",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/cy/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-wo",
+      "name": "Wolof Word Pack",
+      "description": "Unlock 161 Wolof words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "wo",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/wo/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-xh",
+      "name": "Xhosa Word Pack",
+      "description": "Unlock 137 Xhosa words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "xh",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/xh/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-yo",
+      "name": "Yoruba Word Pack",
+      "description": "Unlock 175 Yoruba words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "yo",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/yo/words.json"
+      ],
+      "categories": [
+        "Mixed Words"
+      ]
+    },
+    {
+      "id": "language-zu",
+      "name": "Zulu Word Pack",
+      "description": "Unlock 216 Zulu words for Word Search.",
+      "price_coins": 2000,
+      "language_tag": "zu",
+      "is_language_pack": true,
+      "data": [
+        "https://raw.githubusercontent.com/nextcodelab/data-base-server/refs/heads/main/host_data/dictionary/zu/words.json"
       ],
       "categories": [
         "Mixed Words"
