@@ -702,7 +702,6 @@
     "TUYA",
     "ZELKOVA"
   ],
-  {
   "valid": [
     "ABEJA",
     "AGUILA",
@@ -1047,6 +1046,4 @@
     "ROMBO",
     "TRIANGULO"
   ]
-}
-  
 }
