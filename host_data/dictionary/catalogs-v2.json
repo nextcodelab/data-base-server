@@ -50,7 +50,7 @@
     {
       "id": "spanish-starter",
       "name": "Spanish Starter Pack",
-      "description": "Unlock Spanish fruit word searches and Spanish bonus-word validation.",
+      "description": "Unlock 4,735 Spanish words for Word Search.",
       "price_coins": 2000,
       "language_tag": "es",
       "is_language_pack": true,
@@ -59,12 +59,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5759
     },
     {
       "id": "language-af",
       "name": "Afrikaans Word Pack",
-      "description": "Unlock 313 Afrikaans words for Word Search.",
+      "description": "Unlock 4,994 Afrikaans words for Word Search.",
       "price_coins": 2000,
       "language_tag": "af",
       "is_language_pack": true,
@@ -73,12 +74,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 4994
     },
     {
       "id": "language-ak",
       "name": "Akan Word Pack",
-      "description": "Unlock 257 Akan words for Word Search.",
+      "description": "Unlock 1,144 Akan words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ak",
       "is_language_pack": true,
@@ -87,12 +89,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 1144
     },
     {
       "id": "language-sq",
       "name": "Albanian Word Pack",
-      "description": "Unlock 239 Albanian words for Word Search.",
+      "description": "Unlock 5,000 Albanian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "sq",
       "is_language_pack": true,
@@ -101,12 +104,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-am",
       "name": "Amharic Word Pack",
-      "description": "Unlock 107 Amharic words for Word Search.",
+      "description": "Unlock 648 Amharic words for Word Search.",
       "price_coins": 2000,
       "language_tag": "am",
       "is_language_pack": true,
@@ -115,7 +119,8 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 648
     },
     {
       "id": "language-blo",
@@ -129,12 +134,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 46
     },
     {
       "id": "language-ar",
       "name": "Arabic Word Pack",
-      "description": "Unlock 172 Arabic words for Word Search.",
+      "description": "Unlock 5,000 Arabic words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ar",
       "is_language_pack": true,
@@ -143,12 +149,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-hy",
       "name": "Armenian Word Pack",
-      "description": "Unlock 272 Armenian words for Word Search.",
+      "description": "Unlock 5,000 Armenian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "hy",
       "is_language_pack": true,
@@ -157,12 +164,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-as",
       "name": "Assamese Word Pack",
-      "description": "Unlock 76 Assamese words for Word Search.",
+      "description": "Unlock 511 Assamese words for Word Search.",
       "price_coins": 2000,
       "language_tag": "as",
       "is_language_pack": true,
@@ -171,12 +179,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 511
     },
     {
       "id": "language-az",
       "name": "Azerbaijani Word Pack",
-      "description": "Unlock 244 Azerbaijani words for Word Search.",
+      "description": "Unlock 5,000 Azerbaijani words for Word Search.",
       "price_coins": 2000,
       "language_tag": "az",
       "is_language_pack": true,
@@ -185,12 +194,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-bn",
       "name": "Bangla Word Pack",
-      "description": "Unlock 83 Bangla words for Word Search.",
+      "description": "Unlock 1,952 Bangla words for Word Search.",
       "price_coins": 2000,
       "language_tag": "bn",
       "is_language_pack": true,
@@ -199,12 +209,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 1952
     },
     {
       "id": "language-ba",
       "name": "Bashkir Word Pack",
-      "description": "Unlock 249 Bashkir words for Word Search.",
+      "description": "Unlock 2,092 Bashkir words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ba",
       "is_language_pack": true,
@@ -213,12 +224,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 2092
     },
     {
       "id": "language-eu",
       "name": "Basque Word Pack",
-      "description": "Unlock 279 Basque words for Word Search.",
+      "description": "Unlock 4,332 Basque words for Word Search.",
       "price_coins": 2000,
       "language_tag": "eu",
       "is_language_pack": true,
@@ -227,12 +239,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 4332
     },
     {
       "id": "language-be",
       "name": "Belarusian Word Pack",
-      "description": "Unlock 279 Belarusian words for Word Search.",
+      "description": "Unlock 4,435 Belarusian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "be",
       "is_language_pack": true,
@@ -241,12 +254,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 4435
     },
     {
       "id": "language-bs",
       "name": "Bosnian Word Pack",
-      "description": "Unlock 279 Bosnian words for Word Search.",
+      "description": "Unlock 5,000 Bosnian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "bs",
       "is_language_pack": true,
@@ -255,12 +269,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-br",
       "name": "Breton Word Pack",
-      "description": "Unlock 234 Breton words for Word Search.",
+      "description": "Unlock 1,251 Breton words for Word Search.",
       "price_coins": 2000,
       "language_tag": "br",
       "is_language_pack": true,
@@ -269,12 +284,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 1251
     },
     {
       "id": "language-bg",
       "name": "Bulgarian Word Pack",
-      "description": "Unlock 272 Bulgarian words for Word Search.",
+      "description": "Unlock 5,000 Bulgarian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "bg",
       "is_language_pack": true,
@@ -283,12 +299,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-yue-hans",
       "name": "Cantonese (Simplified) Word Pack",
-      "description": "Unlock 377 Cantonese (Simplified) words for Word Search.",
+      "description": "Unlock 5,000 Cantonese (Simplified) words for Word Search.",
       "price_coins": 2000,
       "language_tag": "yue-Hans",
       "is_language_pack": true,
@@ -297,12 +314,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-yue",
       "name": "Cantonese Word Pack",
-      "description": "Unlock 377 Cantonese words for Word Search.",
+      "description": "Unlock 5,000 Cantonese words for Word Search.",
       "price_coins": 2000,
       "language_tag": "yue",
       "is_language_pack": true,
@@ -311,12 +329,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-ca",
       "name": "Catalan Word Pack",
-      "description": "Unlock 260 Catalan words for Word Search.",
+      "description": "Unlock 5,000 Catalan words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ca",
       "is_language_pack": true,
@@ -325,12 +344,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-chr",
       "name": "Cherokee Word Pack",
-      "description": "Unlock 106 Cherokee words for Word Search.",
+      "description": "Unlock 1,113 Cherokee words for Word Search.",
       "price_coins": 2000,
       "language_tag": "chr",
       "is_language_pack": true,
@@ -339,12 +359,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 1113
     },
     {
       "id": "language-zh",
       "name": "Chinese Word Pack",
-      "description": "Unlock 390 Chinese words for Word Search.",
+      "description": "Unlock 5,000 Chinese words for Word Search.",
       "price_coins": 2000,
       "language_tag": "zh",
       "is_language_pack": true,
@@ -353,12 +374,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-cv",
       "name": "Chuvash Word Pack",
-      "description": "Unlock 252 Chuvash words for Word Search.",
+      "description": "Unlock 765 Chuvash words for Word Search.",
       "price_coins": 2000,
       "language_tag": "cv",
       "is_language_pack": true,
@@ -367,12 +389,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 765
     },
     {
       "id": "language-hr",
       "name": "Croatian Word Pack",
-      "description": "Unlock 276 Croatian words for Word Search.",
+      "description": "Unlock 5,000 Croatian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "hr",
       "is_language_pack": true,
@@ -381,12 +404,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-cs",
       "name": "Czech Word Pack",
-      "description": "Unlock 268 Czech words for Word Search.",
+      "description": "Unlock 5,000 Czech words for Word Search.",
       "price_coins": 2000,
       "language_tag": "cs",
       "is_language_pack": true,
@@ -395,12 +419,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-da",
       "name": "Danish Word Pack",
-      "description": "Unlock 325 Danish words for Word Search.",
+      "description": "Unlock 5,000 Danish words for Word Search.",
       "price_coins": 2000,
       "language_tag": "da",
       "is_language_pack": true,
@@ -409,12 +434,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-nl",
       "name": "Dutch Word Pack",
-      "description": "Unlock 315 Dutch words for Word Search.",
+      "description": "Unlock 5,000 Dutch words for Word Search.",
       "price_coins": 2000,
       "language_tag": "nl",
       "is_language_pack": true,
@@ -423,12 +449,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-et",
       "name": "Estonian Word Pack",
-      "description": "Unlock 335 Estonian words for Word Search.",
+      "description": "Unlock 4,401 Estonian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "et",
       "is_language_pack": true,
@@ -437,12 +464,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 4401
     },
     {
       "id": "language-fo",
       "name": "Faroese Word Pack",
-      "description": "Unlock 317 Faroese words for Word Search.",
+      "description": "Unlock 5,000 Faroese words for Word Search.",
       "price_coins": 2000,
       "language_tag": "fo",
       "is_language_pack": true,
@@ -451,12 +479,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-fil",
       "name": "Filipino Word Pack",
-      "description": "Unlock 269 Filipino words for Word Search.",
+      "description": "Unlock 5,000 Filipino words for Word Search.",
       "price_coins": 2000,
       "language_tag": "fil",
       "is_language_pack": true,
@@ -465,12 +494,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-fi",
       "name": "Finnish Word Pack",
-      "description": "Unlock 331 Finnish words for Word Search.",
+      "description": "Unlock 5,000 Finnish words for Word Search.",
       "price_coins": 2000,
       "language_tag": "fi",
       "is_language_pack": true,
@@ -479,12 +509,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-fr",
       "name": "French Word Pack",
-      "description": "Unlock 268 French words for Word Search.",
+      "description": "Unlock 5,000 French words for Word Search.",
       "price_coins": 2000,
       "language_tag": "fr",
       "is_language_pack": true,
@@ -493,12 +524,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-gl",
       "name": "Galician Word Pack",
-      "description": "Unlock 282 Galician words for Word Search.",
+      "description": "Unlock 5,000 Galician words for Word Search.",
       "price_coins": 2000,
       "language_tag": "gl",
       "is_language_pack": true,
@@ -507,12 +539,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-ka",
       "name": "Georgian Word Pack",
-      "description": "Unlock 271 Georgian words for Word Search.",
+      "description": "Unlock 5,000 Georgian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ka",
       "is_language_pack": true,
@@ -521,12 +554,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-de",
       "name": "German Word Pack",
-      "description": "Unlock 339 German words for Word Search.",
+      "description": "Unlock 5,000 German words for Word Search.",
       "price_coins": 2000,
       "language_tag": "de",
       "is_language_pack": true,
@@ -535,12 +569,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-el",
       "name": "Greek Word Pack",
-      "description": "Unlock 287 Greek words for Word Search.",
+      "description": "Unlock 5,000 Greek words for Word Search.",
       "price_coins": 2000,
       "language_tag": "el",
       "is_language_pack": true,
@@ -549,12 +584,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-gu",
       "name": "Gujarati Word Pack",
-      "description": "Unlock 84 Gujarati words for Word Search.",
+      "description": "Unlock 1,399 Gujarati words for Word Search.",
       "price_coins": 2000,
       "language_tag": "gu",
       "is_language_pack": true,
@@ -563,12 +599,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 1399
     },
     {
       "id": "language-ha",
       "name": "Hausa Word Pack",
-      "description": "Unlock 179 Hausa words for Word Search.",
+      "description": "Unlock 1,069 Hausa words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ha",
       "is_language_pack": true,
@@ -577,12 +614,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 1069
     },
     {
       "id": "language-he",
       "name": "Hebrew Word Pack",
-      "description": "Unlock 206 Hebrew words for Word Search.",
+      "description": "Unlock 5,000 Hebrew words for Word Search.",
       "price_coins": 2000,
       "language_tag": "he",
       "is_language_pack": true,
@@ -591,12 +629,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-hi",
       "name": "Hindi Word Pack",
-      "description": "Unlock 70 Hindi words for Word Search.",
+      "description": "Unlock 4,375 Hindi words for Word Search.",
       "price_coins": 2000,
       "language_tag": "hi",
       "is_language_pack": true,
@@ -605,12 +644,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 4375
     },
     {
       "id": "language-hu",
       "name": "Hungarian Word Pack",
-      "description": "Unlock 308 Hungarian words for Word Search.",
+      "description": "Unlock 5,000 Hungarian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "hu",
       "is_language_pack": true,
@@ -619,12 +659,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-is",
       "name": "Icelandic Word Pack",
-      "description": "Unlock 334 Icelandic words for Word Search.",
+      "description": "Unlock 5,000 Icelandic words for Word Search.",
       "price_coins": 2000,
       "language_tag": "is",
       "is_language_pack": true,
@@ -633,12 +674,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-ig",
       "name": "Igbo Word Pack",
-      "description": "Unlock 154 Igbo words for Word Search.",
+      "description": "Unlock 1,210 Igbo words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ig",
       "is_language_pack": true,
@@ -647,12 +689,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 1210
     },
     {
       "id": "language-id",
       "name": "Indonesian Word Pack",
-      "description": "Unlock 211 Indonesian words for Word Search.",
+      "description": "Unlock 5,000 Indonesian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "id",
       "is_language_pack": true,
@@ -661,12 +704,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-ga",
       "name": "Irish Word Pack",
-      "description": "Unlock 235 Irish words for Word Search.",
+      "description": "Unlock 5,000 Irish words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ga",
       "is_language_pack": true,
@@ -675,12 +719,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-it",
       "name": "Italian Word Pack",
-      "description": "Unlock 293 Italian words for Word Search.",
+      "description": "Unlock 5,000 Italian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "it",
       "is_language_pack": true,
@@ -689,12 +734,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-ja",
       "name": "Japanese Word Pack",
-      "description": "Unlock 401 Japanese words for Word Search.",
+      "description": "Unlock 5,000 Japanese words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ja",
       "is_language_pack": true,
@@ -703,12 +749,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-jv",
       "name": "Javanese Word Pack",
-      "description": "Unlock 210 Javanese words for Word Search.",
+      "description": "Unlock 1,417 Javanese words for Word Search.",
       "price_coins": 2000,
       "language_tag": "jv",
       "is_language_pack": true,
@@ -717,12 +764,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 1417
     },
     {
       "id": "language-kl",
       "name": "Kalaallisut Word Pack",
-      "description": "Unlock 227 Kalaallisut words for Word Search.",
+      "description": "Unlock 4,746 Kalaallisut words for Word Search.",
       "price_coins": 2000,
       "language_tag": "kl",
       "is_language_pack": true,
@@ -731,12 +779,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 4746
     },
     {
       "id": "language-kn",
       "name": "Kannada Word Pack",
-      "description": "Unlock 95 Kannada words for Word Search.",
+      "description": "Unlock 603 Kannada words for Word Search.",
       "price_coins": 2000,
       "language_tag": "kn",
       "is_language_pack": true,
@@ -745,12 +794,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 603
     },
     {
       "id": "language-kk-arab",
       "name": "Kazakh (Arabic script) Word Pack",
-      "description": "Unlock 253 Kazakh (Arabic script) words for Word Search.",
+      "description": "Unlock 258 Kazakh (Arabic script) words for Word Search.",
       "price_coins": 2000,
       "language_tag": "kk-Arab",
       "is_language_pack": true,
@@ -759,12 +809,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 258
     },
     {
       "id": "language-kk",
       "name": "Kazakh Word Pack",
-      "description": "Unlock 251 Kazakh words for Word Search.",
+      "description": "Unlock 5,000 Kazakh words for Word Search.",
       "price_coins": 2000,
       "language_tag": "kk",
       "is_language_pack": true,
@@ -773,12 +824,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-km",
       "name": "Khmer Word Pack",
-      "description": "Unlock 283 Khmer words for Word Search.",
+      "description": "Unlock 3,537 Khmer words for Word Search.",
       "price_coins": 2000,
       "language_tag": "km",
       "is_language_pack": true,
@@ -787,7 +839,8 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 3537
     },
     {
       "id": "language-rw",
@@ -801,12 +854,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 174
     },
     {
       "id": "language-kok",
       "name": "Konkani Word Pack",
-      "description": "Unlock 81 Konkani words for Word Search.",
+      "description": "Unlock 188 Konkani words for Word Search.",
       "price_coins": 2000,
       "language_tag": "kok",
       "is_language_pack": true,
@@ -815,12 +869,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 188
     },
     {
       "id": "language-ko",
       "name": "Korean Word Pack",
-      "description": "Unlock 312 Korean words for Word Search.",
+      "description": "Unlock 5,000 Korean words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ko",
       "is_language_pack": true,
@@ -829,12 +884,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-ky",
       "name": "Kyrgyz Word Pack",
-      "description": "Unlock 226 Kyrgyz words for Word Search.",
+      "description": "Unlock 2,449 Kyrgyz words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ky",
       "is_language_pack": true,
@@ -843,12 +899,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 2449
     },
     {
       "id": "language-quc",
       "name": "Kʼicheʼ Word Pack",
-      "description": "Unlock 58 Kʼicheʼ words for Word Search.",
+      "description": "Unlock 199 Kʼicheʼ words for Word Search.",
       "price_coins": 2000,
       "language_tag": "quc",
       "is_language_pack": true,
@@ -857,12 +914,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 199
     },
     {
       "id": "language-lo",
       "name": "Lao Word Pack",
-      "description": "Unlock 311 Lao words for Word Search.",
+      "description": "Unlock 1,188 Lao words for Word Search.",
       "price_coins": 2000,
       "language_tag": "lo",
       "is_language_pack": true,
@@ -871,12 +929,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 1188
     },
     {
       "id": "language-lv",
       "name": "Latvian Word Pack",
-      "description": "Unlock 274 Latvian words for Word Search.",
+      "description": "Unlock 5,000 Latvian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "lv",
       "is_language_pack": true,
@@ -885,12 +944,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-lt",
       "name": "Lithuanian Word Pack",
-      "description": "Unlock 271 Lithuanian words for Word Search.",
+      "description": "Unlock 4,708 Lithuanian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "lt",
       "is_language_pack": true,
@@ -899,12 +959,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 4708
     },
     {
       "id": "language-dsb",
       "name": "Lower Sorbian Word Pack",
-      "description": "Unlock 249 Lower Sorbian words for Word Search.",
+      "description": "Unlock 2,024 Lower Sorbian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "dsb",
       "is_language_pack": true,
@@ -913,12 +974,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 2024
     },
     {
       "id": "language-lb",
       "name": "Luxembourgish Word Pack",
-      "description": "Unlock 230 Luxembourgish words for Word Search.",
+      "description": "Unlock 4,503 Luxembourgish words for Word Search.",
       "price_coins": 2000,
       "language_tag": "lb",
       "is_language_pack": true,
@@ -927,12 +989,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 4503
     },
     {
       "id": "language-mk",
       "name": "Macedonian Word Pack",
-      "description": "Unlock 269 Macedonian words for Word Search.",
+      "description": "Unlock 5,000 Macedonian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "mk",
       "is_language_pack": true,
@@ -941,12 +1004,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-ms",
       "name": "Malay Word Pack",
-      "description": "Unlock 180 Malay words for Word Search.",
+      "description": "Unlock 4,599 Malay words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ms",
       "is_language_pack": true,
@@ -955,12 +1019,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 4599
     },
     {
       "id": "language-ml",
       "name": "Malayalam Word Pack",
-      "description": "Unlock 85 Malayalam words for Word Search.",
+      "description": "Unlock 2,924 Malayalam words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ml",
       "is_language_pack": true,
@@ -969,12 +1034,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 2924
     },
     {
       "id": "language-mt",
       "name": "Maltese Word Pack",
-      "description": "Unlock 197 Maltese words for Word Search.",
+      "description": "Unlock 5,000 Maltese words for Word Search.",
       "price_coins": 2000,
       "language_tag": "mt",
       "is_language_pack": true,
@@ -983,12 +1049,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-mr",
       "name": "Marathi Word Pack",
-      "description": "Unlock 77 Marathi words for Word Search.",
+      "description": "Unlock 1,004 Marathi words for Word Search.",
       "price_coins": 2000,
       "language_tag": "mr",
       "is_language_pack": true,
@@ -997,12 +1064,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 1004
     },
     {
       "id": "language-mn",
       "name": "Mongolian Word Pack",
-      "description": "Unlock 190 Mongolian words for Word Search.",
+      "description": "Unlock 2,889 Mongolian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "mn",
       "is_language_pack": true,
@@ -1011,12 +1079,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 2889
     },
     {
       "id": "language-mi",
       "name": "Māori Word Pack",
-      "description": "Unlock 163 Māori words for Word Search.",
+      "description": "Unlock 1,415 Māori words for Word Search.",
       "price_coins": 2000,
       "language_tag": "mi",
       "is_language_pack": true,
@@ -1025,12 +1094,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 1415
     },
     {
       "id": "language-ne",
       "name": "Nepali Word Pack",
-      "description": "Unlock 72 Nepali words for Word Search.",
+      "description": "Unlock 223 Nepali words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ne",
       "is_language_pack": true,
@@ -1039,7 +1109,8 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 223
     },
     {
       "id": "language-pcm",
@@ -1053,12 +1124,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 204
     },
     {
       "id": "language-nso",
       "name": "Northern Sotho Word Pack",
-      "description": "Unlock 173 Northern Sotho words for Word Search.",
+      "description": "Unlock 414 Northern Sotho words for Word Search.",
       "price_coins": 2000,
       "language_tag": "nso",
       "is_language_pack": true,
@@ -1067,12 +1139,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 414
     },
     {
       "id": "language-no",
       "name": "Norwegian Word Pack",
-      "description": "Unlock 339 Norwegian words for Word Search.",
+      "description": "Unlock 5,000 Norwegian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "no",
       "is_language_pack": true,
@@ -1081,12 +1154,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-or",
       "name": "Odia Word Pack",
-      "description": "Unlock 45 Odia words for Word Search.",
+      "description": "Unlock 264 Odia words for Word Search.",
       "price_coins": 2000,
       "language_tag": "or",
       "is_language_pack": true,
@@ -1095,12 +1169,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 264
     },
     {
       "id": "language-om",
       "name": "Oromo Word Pack",
-      "description": "Unlock 216 Oromo words for Word Search.",
+      "description": "Unlock 929 Oromo words for Word Search.",
       "price_coins": 2000,
       "language_tag": "om",
       "is_language_pack": true,
@@ -1109,12 +1184,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 929
     },
     {
       "id": "language-ps",
       "name": "Pashto Word Pack",
-      "description": "Unlock 190 Pashto words for Word Search.",
+      "description": "Unlock 920 Pashto words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ps",
       "is_language_pack": true,
@@ -1123,12 +1199,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 920
     },
     {
       "id": "language-fa",
       "name": "Persian Word Pack",
-      "description": "Unlock 177 Persian words for Word Search.",
+      "description": "Unlock 5,000 Persian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "fa",
       "is_language_pack": true,
@@ -1137,12 +1214,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-pl",
       "name": "Polish Word Pack",
-      "description": "Unlock 275 Polish words for Word Search.",
+      "description": "Unlock 5,000 Polish words for Word Search.",
       "price_coins": 2000,
       "language_tag": "pl",
       "is_language_pack": true,
@@ -1151,12 +1229,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-pt",
       "name": "Portuguese Word Pack",
-      "description": "Unlock 275 Portuguese words for Word Search.",
+      "description": "Unlock 5,000 Portuguese words for Word Search.",
       "price_coins": 2000,
       "language_tag": "pt",
       "is_language_pack": true,
@@ -1165,12 +1244,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-pa-arab",
       "name": "Punjabi (Arabic script) Word Pack",
-      "description": "Unlock 114 Punjabi (Arabic script) words for Word Search.",
+      "description": "Unlock 914 Punjabi (Arabic script) words for Word Search.",
       "price_coins": 2000,
       "language_tag": "pa-Arab",
       "is_language_pack": true,
@@ -1179,12 +1259,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 914
     },
     {
       "id": "language-pa",
       "name": "Punjabi Word Pack",
-      "description": "Unlock 87 Punjabi words for Word Search.",
+      "description": "Unlock 1,029 Punjabi words for Word Search.",
       "price_coins": 2000,
       "language_tag": "pa",
       "is_language_pack": true,
@@ -1193,12 +1274,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 1029
     },
     {
       "id": "language-qu",
       "name": "Quechua Word Pack",
-      "description": "Unlock 262 Quechua words for Word Search.",
+      "description": "Unlock 1,491 Quechua words for Word Search.",
       "price_coins": 2000,
       "language_tag": "qu",
       "is_language_pack": true,
@@ -1207,12 +1289,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 1491
     },
     {
       "id": "language-rhg",
       "name": "Rohingya Word Pack",
-      "description": "Unlock 81 Rohingya words for Word Search.",
+      "description": "Unlock 4,830 Rohingya words for Word Search.",
       "price_coins": 2000,
       "language_tag": "rhg",
       "is_language_pack": true,
@@ -1221,12 +1304,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 4830
     },
     {
       "id": "language-ro",
       "name": "Romanian Word Pack",
-      "description": "Unlock 254 Romanian words for Word Search.",
+      "description": "Unlock 5,000 Romanian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ro",
       "is_language_pack": true,
@@ -1235,12 +1319,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-rm",
       "name": "Romansh Word Pack",
-      "description": "Unlock 260 Romansh words for Word Search.",
+      "description": "Unlock 1,698 Romansh words for Word Search.",
       "price_coins": 2000,
       "language_tag": "rm",
       "is_language_pack": true,
@@ -1249,12 +1334,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 1698
     },
     {
       "id": "language-ru",
       "name": "Russian Word Pack",
-      "description": "Unlock 291 Russian words for Word Search.",
+      "description": "Unlock 5,000 Russian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ru",
       "is_language_pack": true,
@@ -1263,12 +1349,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-sc",
       "name": "Sardinian Word Pack",
-      "description": "Unlock 269 Sardinian words for Word Search.",
+      "description": "Unlock 1,170 Sardinian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "sc",
       "is_language_pack": true,
@@ -1277,12 +1364,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 1170
     },
     {
       "id": "language-gd",
       "name": "Scottish Gaelic Word Pack",
-      "description": "Unlock 205 Scottish Gaelic words for Word Search.",
+      "description": "Unlock 3,750 Scottish Gaelic words for Word Search.",
       "price_coins": 2000,
       "language_tag": "gd",
       "is_language_pack": true,
@@ -1291,12 +1379,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 3750
     },
     {
       "id": "language-sr-latn",
       "name": "Serbian (Latin script) Word Pack",
-      "description": "Unlock 273 Serbian (Latin script) words for Word Search.",
+      "description": "Unlock 5,000 Serbian (Latin script) words for Word Search.",
       "price_coins": 2000,
       "language_tag": "sr-Latn",
       "is_language_pack": true,
@@ -1305,12 +1394,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-sr",
       "name": "Serbian Word Pack",
-      "description": "Unlock 273 Serbian words for Word Search.",
+      "description": "Unlock 5,000 Serbian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "sr",
       "is_language_pack": true,
@@ -1319,12 +1409,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-sd",
       "name": "Sindhi Word Pack",
-      "description": "Unlock 176 Sindhi words for Word Search.",
+      "description": "Unlock 703 Sindhi words for Word Search.",
       "price_coins": 2000,
       "language_tag": "sd",
       "is_language_pack": true,
@@ -1333,12 +1424,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 703
     },
     {
       "id": "language-si",
       "name": "Sinhala Word Pack",
-      "description": "Unlock 111 Sinhala words for Word Search.",
+      "description": "Unlock 163 Sinhala words for Word Search.",
       "price_coins": 2000,
       "language_tag": "si",
       "is_language_pack": true,
@@ -1347,12 +1439,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 163
     },
     {
       "id": "language-sk",
       "name": "Slovak Word Pack",
-      "description": "Unlock 290 Slovak words for Word Search.",
+      "description": "Unlock 4,713 Slovak words for Word Search.",
       "price_coins": 2000,
       "language_tag": "sk",
       "is_language_pack": true,
@@ -1361,12 +1454,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 4713
     },
     {
       "id": "language-sl",
       "name": "Slovenian Word Pack",
-      "description": "Unlock 261 Slovenian words for Word Search.",
+      "description": "Unlock 2,709 Slovenian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "sl",
       "is_language_pack": true,
@@ -1375,12 +1469,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 2709
     },
     {
       "id": "language-so",
       "name": "Somali Word Pack",
-      "description": "Unlock 181 Somali words for Word Search.",
+      "description": "Unlock 826 Somali words for Word Search.",
       "price_coins": 2000,
       "language_tag": "so",
       "is_language_pack": true,
@@ -1389,12 +1484,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 826
     },
     {
       "id": "language-sw",
       "name": "Swahili Word Pack",
-      "description": "Unlock 231 Swahili words for Word Search.",
+      "description": "Unlock 4,934 Swahili words for Word Search.",
       "price_coins": 2000,
       "language_tag": "sw",
       "is_language_pack": true,
@@ -1403,12 +1499,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 4934
     },
     {
       "id": "language-sv",
       "name": "Swedish Word Pack",
-      "description": "Unlock 329 Swedish words for Word Search.",
+      "description": "Unlock 5,000 Swedish words for Word Search.",
       "price_coins": 2000,
       "language_tag": "sv",
       "is_language_pack": true,
@@ -1417,12 +1514,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-tg",
       "name": "Tajik Word Pack",
-      "description": "Unlock 171 Tajik words for Word Search.",
+      "description": "Unlock 2,369 Tajik words for Word Search.",
       "price_coins": 2000,
       "language_tag": "tg",
       "is_language_pack": true,
@@ -1431,12 +1529,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 2369
     },
     {
       "id": "language-ta",
       "name": "Tamil Word Pack",
-      "description": "Unlock 157 Tamil words for Word Search.",
+      "description": "Unlock 3,932 Tamil words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ta",
       "is_language_pack": true,
@@ -1445,12 +1544,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 3932
     },
     {
       "id": "language-te",
       "name": "Telugu Word Pack",
-      "description": "Unlock 69 Telugu words for Word Search.",
+      "description": "Unlock 3,886 Telugu words for Word Search.",
       "price_coins": 2000,
       "language_tag": "te",
       "is_language_pack": true,
@@ -1459,12 +1559,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 3886
     },
     {
       "id": "language-th",
       "name": "Thai Word Pack",
-      "description": "Unlock 347 Thai words for Word Search.",
+      "description": "Unlock 5,000 Thai words for Word Search.",
       "price_coins": 2000,
       "language_tag": "th",
       "is_language_pack": true,
@@ -1473,12 +1574,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-ti",
       "name": "Tigrinya Word Pack",
-      "description": "Unlock 123 Tigrinya words for Word Search.",
+      "description": "Unlock 334 Tigrinya words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ti",
       "is_language_pack": true,
@@ -1487,12 +1589,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 334
     },
     {
       "id": "language-to",
       "name": "Tongan Word Pack",
-      "description": "Unlock 220 Tongan words for Word Search.",
+      "description": "Unlock 415 Tongan words for Word Search.",
       "price_coins": 2000,
       "language_tag": "to",
       "is_language_pack": true,
@@ -1501,12 +1604,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 415
     },
     {
       "id": "language-zh-hant",
       "name": "Traditional Chinese Word Pack",
-      "description": "Unlock 401 Traditional Chinese words for Word Search.",
+      "description": "Unlock 5,000 Traditional Chinese words for Word Search.",
       "price_coins": 2000,
       "language_tag": "zh-Hant",
       "is_language_pack": true,
@@ -1515,7 +1619,8 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-tn",
@@ -1529,12 +1634,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 171
     },
     {
       "id": "language-tr",
       "name": "Turkish Word Pack",
-      "description": "Unlock 230 Turkish words for Word Search.",
+      "description": "Unlock 5,000 Turkish words for Word Search.",
       "price_coins": 2000,
       "language_tag": "tr",
       "is_language_pack": true,
@@ -1543,12 +1649,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-tk",
       "name": "Turkmen Word Pack",
-      "description": "Unlock 248 Turkmen words for Word Search.",
+      "description": "Unlock 1,351 Turkmen words for Word Search.",
       "price_coins": 2000,
       "language_tag": "tk",
       "is_language_pack": true,
@@ -1557,12 +1664,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 1351
     },
     {
       "id": "language-uk",
       "name": "Ukrainian Word Pack",
-      "description": "Unlock 263 Ukrainian words for Word Search.",
+      "description": "Unlock 5,000 Ukrainian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "uk",
       "is_language_pack": true,
@@ -1571,12 +1679,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-hsb",
       "name": "Upper Sorbian Word Pack",
-      "description": "Unlock 247 Upper Sorbian words for Word Search.",
+      "description": "Unlock 1,209 Upper Sorbian words for Word Search.",
       "price_coins": 2000,
       "language_tag": "hsb",
       "is_language_pack": true,
@@ -1585,12 +1694,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 1209
     },
     {
       "id": "language-ur",
       "name": "Urdu Word Pack",
-      "description": "Unlock 176 Urdu words for Word Search.",
+      "description": "Unlock 4,044 Urdu words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ur",
       "is_language_pack": true,
@@ -1599,12 +1709,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 4044
     },
     {
       "id": "language-ug",
       "name": "Uyghur Word Pack",
-      "description": "Unlock 171 Uyghur words for Word Search.",
+      "description": "Unlock 2,627 Uyghur words for Word Search.",
       "price_coins": 2000,
       "language_tag": "ug",
       "is_language_pack": true,
@@ -1613,12 +1724,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 2627
     },
     {
       "id": "language-uz",
       "name": "Uzbek Word Pack",
-      "description": "Unlock 232 Uzbek words for Word Search.",
+      "description": "Unlock 2,532 Uzbek words for Word Search.",
       "price_coins": 2000,
       "language_tag": "uz",
       "is_language_pack": true,
@@ -1627,12 +1739,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 2532
     },
     {
       "id": "language-cy",
       "name": "Welsh Word Pack",
-      "description": "Unlock 222 Welsh words for Word Search.",
+      "description": "Unlock 5,000 Welsh words for Word Search.",
       "price_coins": 2000,
       "language_tag": "cy",
       "is_language_pack": true,
@@ -1641,12 +1754,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 5000
     },
     {
       "id": "language-wo",
       "name": "Wolof Word Pack",
-      "description": "Unlock 161 Wolof words for Word Search.",
+      "description": "Unlock 502 Wolof words for Word Search.",
       "price_coins": 2000,
       "language_tag": "wo",
       "is_language_pack": true,
@@ -1655,12 +1769,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 502
     },
     {
       "id": "language-xh",
       "name": "Xhosa Word Pack",
-      "description": "Unlock 137 Xhosa words for Word Search.",
+      "description": "Unlock 2,306 Xhosa words for Word Search.",
       "price_coins": 2000,
       "language_tag": "xh",
       "is_language_pack": true,
@@ -1669,12 +1784,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 2306
     },
     {
       "id": "language-yo",
       "name": "Yoruba Word Pack",
-      "description": "Unlock 175 Yoruba words for Word Search.",
+      "description": "Unlock 2,217 Yoruba words for Word Search.",
       "price_coins": 2000,
       "language_tag": "yo",
       "is_language_pack": true,
@@ -1683,12 +1799,13 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 2217
     },
     {
       "id": "language-zu",
       "name": "Zulu Word Pack",
-      "description": "Unlock 216 Zulu words for Word Search.",
+      "description": "Unlock 2,245 Zulu words for Word Search.",
       "price_coins": 2000,
       "language_tag": "zu",
       "is_language_pack": true,
@@ -1697,7 +1814,8 @@
       ],
       "categories": [
         "Mixed Words"
-      ]
+      ],
+      "word_count": 2245
     }
   ]
 }
